@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>インフラツーリズム検索</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>インフラツーリズム検索</h1>
+    <label for="name">施設名称：</label>
+    <input type="text" id="name" placeholder="例：角島大橋">
+    <label for="category">カテゴリ：</label>
+    <select id="category">
+        <option value="">すべて</option>
+        <option value="橋梁">橋梁</option>
+        <option value="絶景スポット">絶景スポット</option>
+        <option value="地域・暮らしを支えるインフラ">地域・暮らしを支えるインフラ</option>
+        <option value="下関">下関</option>
+    </select>
+    <button id="searchButton">検索</button>
+    <p id="message" role="status"></p>
+    <div id="result"></div>
+</body>
+</html>
